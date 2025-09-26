@@ -1,0 +1,22 @@
+[
+  {
+    "route": "",
+    "flowLayout": false,
+    "params": {},
+    "title": "layout",
+    "children": [
+      {
+        "route": "",
+        "flowLayout": false,
+        "params": {},
+        "title": "Index"
+      },
+      {
+        "route": "chat",
+        "flowLayout": false,
+        "params": {},
+        "title": "Chat"
+      }
+    ]
+  }
+]
